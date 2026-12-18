@@ -1,0 +1,3 @@
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/phonebook.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/ZERO_CHECK.dir
