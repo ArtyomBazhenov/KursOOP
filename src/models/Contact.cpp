@@ -54,3 +54,7 @@ bool Contact::validate() const {
 
     return true;
 }
+
+int Contact::getBirthDay() const { return birthDay; }
+int Contact::getBirthMonth() const { return birthMonth; }
+int Contact::getBirthYear() const { return birthYear; }

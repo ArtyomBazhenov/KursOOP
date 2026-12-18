@@ -10,7 +10,10 @@ add_executable(phonebook
     src/models/Contact.cpp
     src/services/Validator.cpp
     src/services/ContactManager.cpp
+    src/storage/FileStorage.cpp
 )
+
+target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
 
 if(MSVC)
     target_compile_options(phonebook PRIVATE /utf-8)

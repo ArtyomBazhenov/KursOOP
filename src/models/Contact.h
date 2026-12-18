@@ -29,6 +29,9 @@ public:
     bool hasRequiredFields() const;
     bool validate() const;
 
+    int getBirthDay() const;
+    int getBirthMonth() const;
+    int getBirthYear() const;
 private:
     int id;
     std::string name;

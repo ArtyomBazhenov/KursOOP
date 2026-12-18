@@ -96,7 +96,11 @@ void ContactManager::sortBy(SortField field) {
         break;
     case SortField::BirthDate:
         std::sort(contacts.begin(), contacts.end(),
-            [](const Contact& a, const Contact& b) { return a.getBirthDate() < b.getBirthDate(); });
+            [](const Contact& a, const Contact& b) {
+                if (a.getBirthYear() != b.getBirthYear()) return a.getBirthYear() < b.getBirthYear();
+                if (a.getBirthMonth() != b.getBirthMonth()) return a.getBirthMonth() < b.getBirthMonth();
+                return a.getBirthDay() < b.getBirthDay();
+            });
         break;
     case SortField::Phone:
         std::sort(contacts.begin(), contacts.end(),

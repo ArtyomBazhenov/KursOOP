@@ -16,6 +16,9 @@
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\services\ContactManager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\storage\FileStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <CustomBuild Include="C:\Users\79814\source\repos\KursOOP\CMakeLists.txt" />

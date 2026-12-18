@@ -1,0 +1,38 @@
+[
+    {
+        "address": "",
+        "birthDate": "3.9.2007",
+        "email": "g@g",
+        "id": 1,
+        "name": "git",
+        "patronymic": "r",
+        "phones": [
+            "+78004443333"
+        ],
+        "surname": "gor"
+    },
+    {
+        "address": "",
+        "birthDate": "",
+        "email": "jhbhj@jhv",
+        "id": 2,
+        "name": "nnk",
+        "patronymic": "",
+        "phones": [
+            "+77655556555"
+        ],
+        "surname": "m bn"
+    },
+    {
+        "address": "",
+        "birthDate": "",
+        "email": "a@a",
+        "id": 3,
+        "name": "ArtBazh3",
+        "patronymic": "",
+        "phones": [
+            "+79005151312"
+        ],
+        "surname": "Art3"
+    }
+]
