@@ -37,7 +37,9 @@ bool Validator::checkName(const std::string& name) {
     if (s.front() == '-' || s.back() == '-') return false;
 
     unsigned char first = static_cast<unsigned char>(s.front());
-    bool startsWithLetter = (first >= 'A' && first <= 'Z') || (first >= 'a' && first <= 'z') || (first >= 128);
+    bool startsWithLetter = (first >= 'A' && first <= 'Z') ||
+        (first >= 'a' && first <= 'z') ||
+        (first >= 128);
     if (!startsWithLetter) return false;
 
     for (char c : s) {

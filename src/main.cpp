@@ -3,59 +3,54 @@
 #include "models/Phone.h"
 #include "services/Validator.h"
 
+// Helper function for string validators with retry logic
+std::string getValidatedString(const std::string& prompt, bool (*validator)(const std::string&), const std::string& errorMsg) {
+    while (true) {
+        std::cout << prompt;
+        std::string input;
+        std::getline(std::cin, input);
+        if (input.empty()) return "";
+        if (validator(input)) {
+            return input;
+        }
+        std::cout << errorMsg << "\n";
+    }
+}
+
 int main() {
     std::cout << "Validation test. Empty line to exit.\n";
 
     while (true) {
         std::cout << "\n--- Test 1: Phone ---\n";
-        std::cout << "Enter phone: ";
-        std::string phone;
-        std::getline(std::cin, phone);
+        std::string phone = getValidatedString("Enter phone: ", Validator::checkPhone, "Wrong phone format. Try again.\n");
         if (phone.empty()) break;
-
-        if (Validator::checkPhone(phone)) {
-            std::cout << "Phone OK: " << Validator::formatPhone(phone) << "\n";
-        }
-        else {
-            std::cout << "Phone wrong format.\n";
-        }
+        std::cout << "Phone OK: " << Validator::formatPhone(phone) << "\n";
 
         std::cout << "\n--- Test 2: Name ---\n";
-        std::cout << "Enter name: ";
-        std::string name;
-        std::getline(std::cin, name);
-        if (Validator::checkName(name)) {
-            std::cout << "Name OK: '" << Validator::trim(name) << "'\n";
-        }
-        else {
-            std::cout << "Name wrong format.\n";
-        }
+        std::string name = getValidatedString("Enter name: ", Validator::checkName, "Wrong name format. Try again.\n");
+        if (name.empty()) break;
+        std::cout << "Name OK: '" << Validator::trim(name) << "'\n";
 
         std::cout << "\n--- Test 3: Email ---\n";
-        std::cout << "Enter email: ";
-        std::string email;
-        std::getline(std::cin, email);
-        if (Validator::checkEmail(email)) {
-            std::cout << "Email OK.\n";
-        }
-        else {
-            std::cout << "Email wrong format.\n";
-        }
+        std::string email = getValidatedString("Enter email: ", Validator::checkEmail, "Wrong email format. Try again.\n");
+        if (email.empty()) break;
+        std::cout << "Email OK.\n";
 
         std::cout << "\n--- Test 4: Date (DD MM YYYY) ---\n";
-        std::cout << "Enter day: ";
-        int d; std::cin >> d;
-        std::cout << "Enter month: ";
-        int m; std::cin >> m;
-        std::cout << "Enter year: ";
-        int y; std::cin >> y;
-        std::cin.ignore();
+        int d, m, y;
+        while (true) {
+            std::cout << "Enter day: "; std::cin >> d;
+            std::cout << "Enter month: "; std::cin >> m;
+            std::cout << "Enter year: "; std::cin >> y;
+            std::cin.ignore();
 
-        if (Validator::checkDate(d, m, y)) {
-            std::cout << "Date OK.\n";
-        }
-        else {
-            std::cout << "Date wrong or in the future.\n";
+            if (Validator::checkDate(d, m, y)) {
+                std::cout << "Date OK.\n";
+                break;
+            }
+            else {
+                std::cout << "Wrong date or future date. Try again.\n";
+            }
         }
     }
     return 0;

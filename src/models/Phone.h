@@ -11,8 +11,8 @@ class Phone {
 public:
     Phone();
     Phone(const std::string& rawNumber, PhoneType type = PhoneType::Work);
-    void setNumber(const std::string& rawNumber);
 
+    void setNumber(const std::string& rawNumber);
     void setType(PhoneType type);
 
     std::string getRaw() const;
