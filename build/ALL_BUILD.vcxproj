@@ -178,6 +178,26 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
       <Project>{23D2F662-78C6-3C80-8855-5FEC39043204}</Project>
       <Name>phonebook</Name>
     </ProjectReference>
+    <ProjectReference Include="C:\Users\79814\source\repos\KursOOP\build\test_contact.vcxproj">
+      <Project>{B9EA9DC4-4794-3BE4-BDBA-60FE145F6EF2}</Project>
+      <Name>test_contact</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\79814\source\repos\KursOOP\build\test_contactmanager.vcxproj">
+      <Project>{74EB4298-321A-33CE-9047-7D3CC315A074}</Project>
+      <Name>test_contactmanager</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\79814\source\repos\KursOOP\build\test_filestorage.vcxproj">
+      <Project>{8B0768C2-DDB2-3236-ABB1-20412D3F822B}</Project>
+      <Name>test_filestorage</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\79814\source\repos\KursOOP\build\test_phone.vcxproj">
+      <Project>{865A5745-A7F3-3F5D-B1AB-6CBBB7898F97}</Project>
+      <Name>test_phone</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\79814\source\repos\KursOOP\build\test_validator.vcxproj">
+      <Project>{B6201FA0-BEC3-367A-81E2-645A7B7B8BEF}</Project>
+      <Name>test_validator</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

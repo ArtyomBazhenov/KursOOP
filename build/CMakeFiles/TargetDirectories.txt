@@ -1,3 +1,9 @@
 C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/phonebook.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/test_validator.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/test_phone.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/test_contact.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/test_contactmanager.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/test_filestorage.dir
+C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/RUN_TESTS.dir
 C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/ALL_BUILD.dir
 C:/Users/79814/source/repos/KursOOP/build/CMakeFiles/ZERO_CHECK.dir

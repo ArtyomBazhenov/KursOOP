@@ -4,6 +4,10 @@ project(phonebook LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+if(MSVC)
+    add_compile_options(/utf-8)
+endif()
+
 add_executable(phonebook
     src/main.cpp
     src/models/Phone.cpp
@@ -12,9 +16,45 @@ add_executable(phonebook
     src/services/ContactManager.cpp
     src/storage/FileStorage.cpp
 )
-
 target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
 
-if(MSVC)
-    target_compile_options(phonebook PRIVATE /utf-8)
-endif()
+enable_testing()
+
+add_executable(test_validator
+    tests/test_validator.cpp
+    src/services/Validator.cpp
+)
+
+add_executable(test_phone
+    tests/test_phone.cpp
+    src/models/Phone.cpp
+    src/services/Validator.cpp
+)
+
+add_executable(test_contact
+    tests/test_contact.cpp
+    src/models/Contact.cpp
+    src/models/Phone.cpp
+    src/services/Validator.cpp
+)
+
+add_executable(test_contactmanager
+    tests/test_contactmanager.cpp
+    src/services/ContactManager.cpp
+    src/models/Contact.cpp
+    src/models/Phone.cpp
+    src/services/Validator.cpp
+)
+
+add_executable(test_filestorage
+    tests/test_filestorage.cpp
+    src/storage/FileStorage.cpp
+    src/models/Contact.cpp
+    src/models/Phone.cpp
+    src/services/Validator.cpp
+)
+
+foreach(t test_validator test_phone test_contact test_contactmanager test_filestorage)
+    target_include_directories(${t} PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
+    add_test(NAME ${t} COMMAND ${t})
+endforeach()
