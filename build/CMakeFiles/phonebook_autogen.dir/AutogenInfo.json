@@ -66,7 +66,12 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5Widgets_QWindowsVistaStylePlugin.cmake",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake",
-		"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeParseArguments.cmake"
+		"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeParseArguments.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfigVersion.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfig.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QODBCDriverPlugin.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QPSQLDriverPlugin.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QSQLiteDriverPlugin.cmake"
 	],
 	"CMAKE_SOURCE_DIR" : "C:/Users/79814/source/repos/KursOOP",
 	"CROSS_CONFIG" : false,
@@ -96,6 +101,12 @@
 			"C:/Users/79814/source/repos/KursOOP/src/services/Validator.h",
 			"MU",
 			"GQ6NBGVJMG/moc_Validator.cpp",
+			null
+		],
+		[
+			"C:/Users/79814/source/repos/KursOOP/src/storage/DbStorage.h",
+			"MU",
+			"F2ESZRYZMC/moc_DbStorage.cpp",
 			null
 		],
 		[
@@ -129,10 +140,34 @@
 	"MOC_COMPILATION_FILE_RelWithDebInfo" : "C:/Users/79814/source/repos/KursOOP/build/phonebook_autogen/mocs_compilation_RelWithDebInfo.cpp",
 	"MOC_COMPILATION_FILE_Release" : "C:/Users/79814/source/repos/KursOOP/build/phonebook_autogen/mocs_compilation_Release.cpp",
 	"MOC_DEFINITIONS" : [],
-	"MOC_DEFINITIONS_Debug" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_WIDGETS_LIB", "WIN32" ],
-	"MOC_DEFINITIONS_MinSizeRel" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB", "WIN32" ],
-	"MOC_DEFINITIONS_RelWithDebInfo" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB", "WIN32" ],
-	"MOC_DEFINITIONS_Release" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_NO_DEBUG", "QT_WIDGETS_LIB", "WIN32" ],
+	"MOC_DEFINITIONS_Debug" : [ "QT_CORE_LIB", "QT_GUI_LIB", "QT_SQL_LIB", "QT_WIDGETS_LIB", "WIN32" ],
+	"MOC_DEFINITIONS_MinSizeRel" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_SQL_LIB",
+		"QT_WIDGETS_LIB",
+		"WIN32"
+	],
+	"MOC_DEFINITIONS_RelWithDebInfo" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_SQL_LIB",
+		"QT_WIDGETS_LIB",
+		"WIN32"
+	],
+	"MOC_DEFINITIONS_Release" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_SQL_LIB",
+		"QT_WIDGETS_LIB",
+		"WIN32"
+	],
 	"MOC_DEPEND_FILTERS" : 
 	[
 		[
@@ -149,7 +184,8 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtGui",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtANGLE",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtCore",
-		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc"
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtSql"
 	],
 	"MOC_INCLUDES_MinSizeRel" : 
 	[
@@ -159,7 +195,8 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtGui",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtANGLE",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtCore",
-		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc"
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtSql"
 	],
 	"MOC_INCLUDES_RelWithDebInfo" : 
 	[
@@ -169,7 +206,8 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtGui",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtANGLE",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtCore",
-		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc"
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtSql"
 	],
 	"MOC_INCLUDES_Release" : 
 	[
@@ -179,7 +217,8 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtGui",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtANGLE",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtCore",
-		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc"
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/mkspecs/win32-msvc",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/include/QtSql"
 	],
 	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE", "Q_NAMESPACE_EXPORT" ],
 	"MOC_OPTIONS" : [],
@@ -224,6 +263,11 @@
 		],
 		[
 			"C:/Users/79814/source/repos/KursOOP/src/services/Validator.cpp",
+			"MU",
+			null
+		],
+		[
+			"C:/Users/79814/source/repos/KursOOP/src/storage/DbStorage.cpp",
 			"MU",
 			null
 		],

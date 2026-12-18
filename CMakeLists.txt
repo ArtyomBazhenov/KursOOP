@@ -10,8 +10,7 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
 # Найти Qt5
-find_package(Qt5 REQUIRED COMPONENTS Widgets)
-
+find_package(Qt5 REQUIRED COMPONENTS Widgets Sql)
 if(MSVC)
     add_compile_options(/utf-8)
 endif()
@@ -24,13 +23,13 @@ add_executable(phonebook
     src/services/Validator.cpp
     src/services/ContactManager.cpp
     src/storage/FileStorage.cpp
+    src/storage/DbStorage.cpp
     src/ui/MainWindow.cpp
     src/ui/ContactDialog.cpp
 )
 
 target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
-target_link_libraries(phonebook PRIVATE Qt5::Widgets)
-
+target_link_libraries(phonebook PRIVATE Qt5::Widgets Qt5::Sql)
 # Тесты (без Qt)
 enable_testing()
 

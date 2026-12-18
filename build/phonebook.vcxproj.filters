@@ -22,6 +22,9 @@
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\storage\FileStorage.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\storage\DbStorage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\ui\MainWindow.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

@@ -5,6 +5,7 @@
 #include <QHeaderView>
 #include <QMessageBox>
 
+
 MainWindow::MainWindow(std::shared_ptr<ContactManager> manager, QWidget* parent)
     : QMainWindow(parent), manager(manager) {
     setupUi();
@@ -28,17 +29,44 @@ MainWindow::MainWindow(std::shared_ptr<ContactManager> manager, QWidget* parent)
         });
 
     connect(editButton, &QPushButton::clicked, this, [this]() {
-        int row = table->currentRow();
-        if (row < 0 || row >= currentList.size()) {
-            QMessageBox::information(this, "No Selection", "Please select a contact to edit.");
-            return;
+    int row = table->currentRow();
+    if (row < 0 || row >= (int)currentList.size()) {
+        QMessageBox::information(this, "No Selection", "Please select a contact to edit.");
+        return;
+    }
+    
+    qDebug() << "=== Edit button clicked ===";
+    qDebug() << "Selected row:" << row;
+    qDebug() << "Original contact ID:" << currentList[row].getId();
+    qDebug() << "Original contact Name:" << QString::fromStdString(currentList[row].getName());
+    
+    ContactDialog dialog(currentList[row], this);
+    int result = dialog.exec();
+    qDebug() << "Dialog result:" << (result == QDialog::Accepted ? "Accepted" : "Rejected");
+    
+    if (result == QDialog::Accepted) {
+        Contact updated = dialog.getContact();
+        qDebug() << "Updated contact data:";
+        qDebug() << "  ID:" << updated.getId();
+        qDebug() << "  Name:" << QString::fromStdString(updated.getName());
+        qDebug() << "  Surname:" << QString::fromStdString(updated.getSurname());
+        qDebug() << "  Email:" << QString::fromStdString(updated.getEmail());
+        qDebug() << "  Phones count:" << updated.getPhones().size();
+        qDebug() << "  validate():" << updated.validate();
+        
+        for (const auto& p : updated.getPhones()) {
+            qDebug() << "    Phone:" << QString::fromStdString(p.getFormatted()) << "valid:" << p.isValid();
         }
-        ContactDialog dialog(currentList[row], this);
-        if (dialog.exec() == QDialog::Accepted) {
-            this->manager->updateContact(dialog.getContact());
-            refreshTable(this->manager->getAllContacts());
-        }
-        });
+        
+        bool updated_result = this->manager->updateContact(updated);
+        qDebug() << "updateContact() returned:" << updated_result;
+        
+        auto all = this->manager->getAllContacts();
+        qDebug() << "Total contacts after update:" << all.size();
+        
+        refreshTable(all);
+    }
+});
 
     connect(deleteButton, &QPushButton::clicked, this, [this]() {
         int row = table->currentRow();

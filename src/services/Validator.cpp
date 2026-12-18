@@ -85,7 +85,7 @@ bool Validator::checkDate(int day, int month, int year) {
 
     if (year > curYear) return false;
     if (year == curYear && month > curMonth) return false;
-    if (year == curYear && month == curMonth && day >= curDay) return false;
+    if (year == curYear && month == curMonth && day > curDay) return false;
 
     return true;
 }

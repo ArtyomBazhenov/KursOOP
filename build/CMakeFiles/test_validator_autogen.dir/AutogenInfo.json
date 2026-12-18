@@ -66,7 +66,12 @@
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5Widgets_QWindowsVistaStylePlugin.cmake",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake",
 		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsMacros.cmake",
-		"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeParseArguments.cmake"
+		"C:/Program Files/Microsoft Visual Studio/2022/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.31/Modules/CMakeParseArguments.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfigVersion.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfig.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QODBCDriverPlugin.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QPSQLDriverPlugin.cmake",
+		"C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QSQLiteDriverPlugin.cmake"
 	],
 	"CMAKE_SOURCE_DIR" : "C:/Users/79814/source/repos/KursOOP",
 	"CROSS_CONFIG" : false,

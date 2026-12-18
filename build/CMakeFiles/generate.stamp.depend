@@ -49,6 +49,11 @@ C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Gui/Qt5Gui_QWebpPlugin.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Gui/Qt5Gui_QWindowsIntegrationPlugin.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Gui/Qt5Gui_QXdgDesktopPortalThemePlugin.cmake
+C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfig.cmake
+C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5SqlConfigVersion.cmake
+C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QODBCDriverPlugin.cmake
+C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QPSQLDriverPlugin.cmake
+C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Sql/Qt5Sql_QSQLiteDriverPlugin.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfig.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigExtras.cmake
 C:/Qt/Qt5.14.2/5.14.2/msvc2015_64/lib/cmake/Qt5Widgets/Qt5WidgetsConfigVersion.cmake
