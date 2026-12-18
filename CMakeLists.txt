@@ -4,10 +4,19 @@ project(phonebook LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+# Включаем автоматическую обработку Qt-метаобъектов (Q_OBJECT, signals/slots)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTORCC ON)
+set(CMAKE_AUTOUIC ON)
+
+# Найти Qt5
+find_package(Qt5 REQUIRED COMPONENTS Widgets)
+
 if(MSVC)
     add_compile_options(/utf-8)
 endif()
 
+# Основное приложение
 add_executable(phonebook
     src/main.cpp
     src/models/Phone.cpp
@@ -15,9 +24,13 @@ add_executable(phonebook
     src/services/Validator.cpp
     src/services/ContactManager.cpp
     src/storage/FileStorage.cpp
+    src/ui/MainWindow.cpp
 )
-target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
 
+target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
+target_link_libraries(phonebook PRIVATE Qt5::Widgets)
+
+# Тесты (без Qt)
 enable_testing()
 
 add_executable(test_validator
@@ -55,6 +68,5 @@ add_executable(test_filestorage
 )
 
 foreach(t test_validator test_phone test_contact test_contactmanager test_filestorage)
-    target_include_directories(${t} PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
     add_test(NAME ${t} COMMAND ${t})
 endforeach()
