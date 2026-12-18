@@ -7,6 +7,9 @@
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\models\Phone.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\models\Contact.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\services\Validator.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
