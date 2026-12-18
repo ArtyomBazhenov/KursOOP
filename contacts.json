@@ -1,0 +1,26 @@
+[
+    {
+        "address": "adress",
+        "birthDate": "3.9.2007",
+        "email": "g@g",
+        "id": 1,
+        "name": "Bit",
+        "patronymic": "Role",
+        "phones": [
+            "+78004443333"
+        ],
+        "surname": "Rab"
+    },
+    {
+        "address": "",
+        "birthDate": "",
+        "email": "a@a",
+        "id": 3,
+        "name": "ArtBazh3",
+        "patronymic": "",
+        "phones": [
+            "+79005151312"
+        ],
+        "surname": "Art3"
+    }
+]
