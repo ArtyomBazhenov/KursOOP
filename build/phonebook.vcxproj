@@ -328,6 +328,7 @@ if %errorlevel% neq 0 goto :VCEnd</Command>
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\models\Phone.cpp" />
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\models\Contact.cpp" />
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\services\Validator.cpp" />
+    <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\services\ContactManager.cpp" />
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>

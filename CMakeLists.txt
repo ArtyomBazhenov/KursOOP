@@ -9,6 +9,7 @@ add_executable(phonebook
     src/models/Phone.cpp
     src/models/Contact.cpp
     src/services/Validator.cpp
+    src/services/ContactManager.cpp
 )
 
 if(MSVC)
