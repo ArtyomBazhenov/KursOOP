@@ -25,6 +25,9 @@
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\ui\MainWindow.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="C:\Users\79814\source\repos\KursOOP\src\ui\ContactDialog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="C:\Users\79814\source\repos\KursOOP\build\phonebook_autogen\mocs_compilation_Release.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>

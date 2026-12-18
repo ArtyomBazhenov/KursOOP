@@ -13,3 +13,6 @@ C:/Users/79814/source/repos/KursOOP/src/services/ContactManager.cpp
 C:/Users/79814/source/repos/KursOOP/src/services/Validator.cpp
 C:/Users/79814/source/repos/KursOOP/src/storage/FileStorage.cpp
 C:/Users/79814/source/repos/KursOOP/src/ui/MainWindow.cpp
+C:/Users/79814/source/repos/KursOOP/src/ui/ContactDialog.h
+ mmc:Q_OBJECT
+C:/Users/79814/source/repos/KursOOP/src/ui/ContactDialog.cpp

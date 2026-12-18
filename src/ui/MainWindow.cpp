@@ -1,7 +1,9 @@
 #include "MainWindow.h"
+#include "ContactDialog.h"
 #include <QVBoxLayout>
 #include <QHBoxLayout>
 #include <QHeaderView>
+#include <QMessageBox>
 
 MainWindow::MainWindow(std::shared_ptr<ContactManager> manager, QWidget* parent)
     : QMainWindow(parent), manager(manager) {
@@ -16,6 +18,42 @@ MainWindow::MainWindow(std::shared_ptr<ContactManager> manager, QWidget* parent)
         };
     connect(searchButton, &QPushButton::clicked, this, doSearch);
     connect(searchEdit, &QLineEdit::returnPressed, this, doSearch);
+
+    connect(addButton, &QPushButton::clicked, this, [this]() {
+        ContactDialog dialog(this);
+        if (dialog.exec() == QDialog::Accepted) {
+            this->manager->addContact(dialog.getContact());
+            refreshTable(this->manager->getAllContacts());
+        }
+        });
+
+    connect(editButton, &QPushButton::clicked, this, [this]() {
+        int row = table->currentRow();
+        if (row < 0 || row >= currentList.size()) {
+            QMessageBox::information(this, "No Selection", "Please select a contact to edit.");
+            return;
+        }
+        ContactDialog dialog(currentList[row], this);
+        if (dialog.exec() == QDialog::Accepted) {
+            this->manager->updateContact(dialog.getContact());
+            refreshTable(this->manager->getAllContacts());
+        }
+        });
+
+    connect(deleteButton, &QPushButton::clicked, this, [this]() {
+        int row = table->currentRow();
+        if (row < 0 || row >= currentList.size()) {
+            QMessageBox::information(this, "No Selection", "Please select a contact to delete.");
+            return;
+        }
+        auto reply = QMessageBox::question(this, "Confirm Delete",
+            "Are you sure you want to delete this contact?",
+            QMessageBox::Yes | QMessageBox::No);
+        if (reply == QMessageBox::Yes) {
+            this->manager->removeContact(currentList[row].getId());
+            refreshTable(this->manager->getAllContacts());
+        }
+        });
 
     refreshTable(this->manager->getAllContacts());
 }

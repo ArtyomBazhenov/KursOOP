@@ -25,6 +25,7 @@ add_executable(phonebook
     src/services/ContactManager.cpp
     src/storage/FileStorage.cpp
     src/ui/MainWindow.cpp
+    src/ui/ContactDialog.cpp
 )
 
 target_include_directories(phonebook PRIVATE ${CMAKE_SOURCE_DIR}/third_party)
